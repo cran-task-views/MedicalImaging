@@ -321,6 +321,19 @@ metabolites with important biochemical roles.
     imaging from other high-throughput fields such as gene expression
     analysis (cf. [the `sva` package on
     Bioconductor](https://doi.org/doi:10.18129/B9.bioc.sva)).
+-   The `r pkg("rplatypus")` package fits deep-learning models for
+    medical images - semantic segmentation, instance segmentation,
+    object detection and classification - on 2D images and 3D volumes
+    alike. It reads NIfTI and DICOM, with orientation and voxel spacing
+    honoured, and ordinary PNG, JPEG and TIFF alongside them. A model is
+    described once, as R calls or as a single YAML file, and that
+    description trains it, predicts with it and scores it per case as
+    well as in aggregate. A train/validation split carries a grouping
+    pattern, usually the patient, which has to be given explicitly even
+    when it is null. The models themselves are implemented in Python:
+    the package pins one exact version of a companion package,
+    `pyplatypus`, and reaches it through `reticulate`, which resolves an
+    isolated environment on first use.
 
 ### Positron Emission Tomography (PET)
 
